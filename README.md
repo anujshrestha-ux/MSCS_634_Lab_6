@@ -7,7 +7,7 @@
 This lab applies two frequent-pattern mining algorithms, Apriori and FP-Growth, to a public market-basket dataset (*Groceries*: 9,835 real grocery transactions, 169 distinct items). The work covers data cleaning and exploration, mining frequent itemsets with both algorithms at the same support threshold, comparing their output and run time, generating association rules (support, confidence, lift), and visualizing the results with Seaborn.
 
 ## Repository Contents
-- `Lab6_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
+- `notebooks_Lab6_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
 - `groceries.csv` – the transaction data (one basket per line)
 - `cooccurrence_heatmap.png` – co-occurrence of the 15 most popular items
 - `confidence_vs_lift.png` – scatter plot of the generated rules
